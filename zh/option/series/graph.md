@@ -517,11 +517,11 @@ links: [{
 
 ### source(string|number)
 
-边的[源节点名称](~series-graph.data.name)的字符串，也支持使用数字表示源节点的索引。
+使用源节点的 `id` 字符串。如果未设置 `id`，则使用源节点的[名称](~series-graph.data.name)。数字表示从 0 开始的节点索引。
 
 ### target(string|number)
 
-边的[目标节点名称](~series-graph.data.name)的字符串，也支持使用数字表示源节点的索引。
+使用目标节点的 `id` 字符串。如果未设置 `id`，则使用目标节点的[名称](~series-graph.data.name)。数字表示从 0 开始的节点索引。
 
 ### value(number)
 
