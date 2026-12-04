@@ -480,11 +480,11 @@ links: [{
 
 ### source(string|number)
 
-A string representing the [name of source node](~series-graph.data.name) on edge. Can also be a number representing the node index.
+Use the source node's `id` as a string, or its [name](~series-graph.data.name) if it has no `id`. A number is interpreted as the zero-based node index.
 
 ### target(string|number)
 
-A string representing the [name of target node](~series-graph.data.name) on edge. Can also be a number representing node index.
+Use the target node's `id` as a string, or its [name](~series-graph.data.name) if it has no `id`. A number is interpreted as the zero-based node index.
 
 ### value(number)
 
