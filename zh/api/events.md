@@ -201,6 +201,21 @@ chart.on('mouseover', {seriesIndex: 1, name: 'xx'}, function (params) {
 ```
 
 
+## updateaxispointer(Event)
+
+坐标轴指示器更新时触发。`axesInfo` 包含每个显示指示器的坐标轴的信息，指示器隐藏时该数组可以为空。
+
+每一项通过维度（`axisDim`，例如 `'x'` 或 `'y'`）和组件索引（`axisIndex`）标识坐标轴。`value` 表示指示器在该轴上的位置。在类目轴上，这个值是从 0 开始的类目索引。
+
+```ts
+myChart.on('updateaxispointer', function (event) {
+    event.axesInfo.forEach(function (axis) {
+        console.log(axis.axisDim, axis.axisIndex, axis.value);
+    });
+});
+```
+
+
 ## axisbreakchanged(Event)
 
 {{ use: partial-version(version = "6.0.0") }}

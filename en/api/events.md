@@ -202,6 +202,21 @@ Event when trigger legend scroll.
 ```
 
 
+## updateaxispointer(Event)
+
+Fired when the axis pointer is updated. `axesInfo` contains one entry for each axis with a visible pointer and can be empty when the pointer is hidden.
+
+Each entry identifies the axis by its dimension (`axisDim`, for example `'x'` or `'y'`) and component index (`axisIndex`). Its `value` is the pointer position on that axis. On a category axis, this is the zero-based category index.
+
+```ts
+myChart.on('updateaxispointer', function (event) {
+    event.axesInfo.forEach(function (axis) {
+        console.log(axis.axisDim, axis.axisIndex, axis.value);
+    });
+});
+```
+
+
 ## axisbreakchanged(Event)
 
 {{ use: partial-version(version = "6.0.0") }}
