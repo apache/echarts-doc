@@ -127,7 +127,7 @@
 | [series-sankey](~series-sankey)                 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅        | ✅       |
 | [series-funnel](~series-funnel)                 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅        | ✅       |
 | [series-gauge](~series-gauge)                 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅        | ✅       |
-| [series-pictorialBar](~series-pictorialBar)   | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ (✅ 如果通过其他坐标系，如 [grid](~grid)) | ❌ (✅ 如果通过其他坐标系，如 [grid](~grid)) |
+| [series-pictorialBar](~series-pictorialBar)   | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ (✅ 如果通过其他坐标系，如 [grid](~grid)) | ❌ (✅ 如果通过其他坐标系，如 [grid](~grid)) |
 | [series-themeRiver](~series-themeRiver)       | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ (✅ 如果通过其他坐标系，如 [singleAxis](~singleAxis)) | ❌ (✅ 如果通过其他坐标系，如 [singleAxis](~singleAxis)) |
 | [series-chord](~series-chord)                 | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅        | ✅       |
 | [title](~title)                               | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅        | ✅       |
