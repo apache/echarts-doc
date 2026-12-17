@@ -61,7 +61,11 @@ const option = {
 
 ## radarIndex(number)
 
-雷达图所使用的 [radar](~radar) 组件的 index。
+该系列使用的 [radar](~radar) 组件的索引。`radarIndex` 和 [radarId](~series-radar.radarId) 均未指定时，使用第一个雷达图坐标系。
+
+## radarId(string|number)
+
+通过 [id](~radar.id) 指定该系列使用的雷达图坐标系。例如，`radarId: 'right'` 选择 `id: 'right'` 的组件。同时指定 [radarIndex](~series-radar.radarIndex) 和 `radarId` 时，`radarIndex` 优先。
 
 {{ use: partial-symbol(
     seriesType = "radar",
