@@ -407,11 +407,29 @@ data: [{
 }]
 ```
 
-**注意:** 节点的`name`不能重复。
+### id(string)
+
+节点标识，用于 [links.source](~series-graph.links.source) 和 [links.target](~series-graph.links.target)。未设置时使用 [name](~series-graph.data.name) 作为标识；两者均未设置时，将节点在 [data](~series-graph.data) 中的索引转为字符串作为标识。同一系列中的节点标识必须唯一。
+
+设置不同的 `id` 后，节点可以使用相同的 `name`。例如：
+
+```ts
+data: [{
+    id: 'person-1',
+    name: '李白'
+}, {
+    id: 'person-2',
+    name: '李白'
+}],
+links: [{
+    source: 'person-1',
+    target: 'person-2'
+}]
+```
 
 ### name(string)
 
-数据项名称。
+数据项名称。设置 [id](~series-graph.data.id) 后，`name` 不再用于查找边的端点。
 
 ### x(number)
 
@@ -517,11 +535,13 @@ links: [{
 
 ### source(string|number)
 
-边的[源节点名称](~series-graph.data.name)的字符串，也支持使用数字表示源节点的索引。
+字符串按照 [data.id](~series-graph.data.id) 的规则指定源节点，数字表示源节点在 [data](~series-graph.data) 中从 0 开始的索引。
+
+例如，`source: '1'` 指向标识为 `'1'` 的节点，而 `source: 1` 指向 `data` 中的第二个节点。
 
 ### target(string|number)
 
-边的[目标节点名称](~series-graph.data.name)的字符串，也支持使用数字表示源节点的索引。
+字符串按照 [data.id](~series-graph.data.id) 的规则指定目标节点，数字表示目标节点在 [data](~series-graph.data) 中从 0 开始的索引。规则与 [source](~series-graph.links.source) 相同。
 
 ### value(number)
 

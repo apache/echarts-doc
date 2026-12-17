@@ -372,9 +372,29 @@ data: [{
 }]
 ```
 
+### id(string)
+
+Node identifier, used by [links.source](~series-graph.links.source) and [links.target](~series-graph.links.target). If omitted, [name](~series-graph.data.name) is used as the identifier; if both are omitted, the node's index in [data](~series-graph.data) is converted to a string and used instead. Node identifiers must be unique within the series.
+
+Nodes can share the same `name` when they have distinct `id` values. For example:
+
+```ts
+data: [{
+    id: 'person-1',
+    name: 'Alice'
+}, {
+    id: 'person-2',
+    name: 'Alice'
+}],
+links: [{
+    source: 'person-1',
+    target: 'person-2'
+}]
+```
+
 ### name(string)
 
-Name of data item.
+Name of data item. When [id](~series-graph.data.id) is set, `name` is not used to resolve link endpoints.
 
 ### x(number)
 
@@ -480,11 +500,13 @@ links: [{
 
 ### source(string|number)
 
-A string representing the [name of source node](~series-graph.data.name) on edge. Can also be a number representing the node index.
+A string identifying the source node according to [data.id](~series-graph.data.id), or a number specifying its zero-based index in [data](~series-graph.data).
+
+For example, `source: '1'` refers to the node with identifier `'1'`, while `source: 1` refers to the second node in `data`.
 
 ### target(string|number)
 
-A string representing the [name of target node](~series-graph.data.name) on edge. Can also be a number representing node index.
+A string identifying the target node according to [data.id](~series-graph.data.id), or a number specifying its zero-based index in [data](~series-graph.data). The same rules as [source](~series-graph.links.source) apply.
 
 ### value(number)
 
