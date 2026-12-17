@@ -25,7 +25,11 @@ Here is the example of AQI data which is presented in radar chart.
 
 ## radarIndex(number)
 
-Index of [radar](~radar) (coordinate system) component that radar chart uses.
+The index of the [radar](~radar) component used by this series. If neither `radarIndex` nor [radarId](~series-radar.radarId) is specified, the series uses the first radar component.
+
+## radarId(string|number)
+
+Selects the radar component by its [id](~radar.id). For example, `radarId: 'right'` selects the component with `id: 'right'`. If both [radarIndex](~series-radar.radarIndex) and `radarId` are specified, `radarIndex` takes precedence.
 
 {{ use: partial-symbol(
     seriesType = "radar",
