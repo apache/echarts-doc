@@ -302,6 +302,8 @@ data: [{
     name: 'series 1',
     // compulsorily set icon as a circle
     icon: 'circle',
+    itemWidth: 18,
+    itemHeight: 18,
     // set up the text in red
     textStyle: {
         color: 'red'
@@ -318,6 +320,18 @@ Name of legend, which should be the `name` value of a certain series. If it is a
 Icon of the legend.
 
 {{ use: partial-icon() }}
+
+### itemWidth(number)
+
+{{ use: partial-version(version = "6.2.0") }}
+
+Width of this item's icon in pixels. Defaults to [legend.itemWidth](~legend.itemWidth).
+
+### itemHeight(number)
+
+{{ use: partial-version(version = "6.2.0") }}
+
+Height of this item's icon in pixels. Defaults to [legend.itemHeight](~legend.itemHeight).
 
 {{ use: partial-legend-style(
     name = "Legend Item",

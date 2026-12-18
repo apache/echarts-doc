@@ -399,6 +399,8 @@ data: [{
     name: '系列1',
     // 强制设置图形为圆。
     icon: 'circle',
+    itemWidth: 18,
+    itemHeight: 18,
     // 设置文本为红色
     textStyle: {
         color: 'red'
@@ -415,6 +417,18 @@ data: [{
 图例项的 icon。
 
 {{ use: partial-icon() }}
+
+### itemWidth(number)
+
+{{ use: partial-version(version = "6.2.0") }}
+
+该图例项的图标宽度，单位为像素。未设置时沿用 [legend.itemWidth](~legend.itemWidth)。
+
+### itemHeight(number)
+
+{{ use: partial-version(version = "6.2.0") }}
+
+该图例项的图标高度，单位为像素。未设置时沿用 [legend.itemHeight](~legend.itemHeight)。
 
 {{ use: partial-legend-style(
     name = "图例项",
