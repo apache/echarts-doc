@@ -67,7 +67,7 @@ Only work when main axis is `'category'` axis (`axis.type` is `'category'`). Opt
 
 <ExampleUIControlBoolean />
 
-Whether to connect the line across null points.
+Whether to connect the line across null points. The style of the connections can be specified by [nullLineStyle](~series-line.nullLineStyle).
 
 {{ use: partial-clip(
     prefix = "#",
@@ -191,6 +191,28 @@ The style of the symbol point of broken line.
 ## lineStyle(Object)
 
 Line style.
+
+{{ use: partial-line-style(
+    prefix = "##",
+    defaultWidth = 2
+) }}
+
+## nullLineStyle(Object)
+
+{{ use: partial-version(
+    version = "6.2.0"
+) }}
+
+Style of the line segments that connect across null points, which can be used to distinguish missing data from real data. It only works when [connectNulls](~series-line.connectNulls) is `true`.
+
+Unspecified properties are inherited from [lineStyle](~series-line.lineStyle). For example, connect the null points with a dashed line:
+
+```ts
+connectNulls: true,
+nullLineStyle: {
+    type: 'dashed'
+}
+```
 
 {{ use: partial-line-style(
     prefix = "##",

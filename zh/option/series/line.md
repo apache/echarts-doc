@@ -96,7 +96,7 @@ const option = {
 
 <ExampleUIControlBoolean />
 
-是否连接空数据。
+是否连接空数据。可以通过 [nullLineStyle](~series-line.nullLineStyle) 指定连线的样式。
 
 {{ use: partial-clip(
     prefix = "#",
@@ -222,6 +222,28 @@ const option = {
 线条样式。
 
 **注：** 修改 `lineStyle` 中的颜色不会影响图例颜色，如果需要图例颜色和折线图颜色一致，需修改 [itemStyle.color](~series-line.itemStyle.color)，线条颜色默认也会取该颜色。
+
+{{ use: partial-line-style(
+    prefix = "##",
+    defaultWidth = 2
+) }}
+
+## nullLineStyle(Object)
+
+{{ use: partial-version(
+    version = "6.2.0"
+) }}
+
+跨越空数据的连线的样式，可用于区分缺失数据和真实数据。仅在 [connectNulls](~series-line.connectNulls) 为 `true` 时有效。
+
+未指定的属性会继承自 [lineStyle](~series-line.lineStyle)。例如，用虚线连接空数据：
+
+```ts
+connectNulls: true,
+nullLineStyle: {
+    type: 'dashed'
+}
+```
 
 {{ use: partial-line-style(
     prefix = "##",
