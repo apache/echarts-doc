@@ -31,11 +31,12 @@ When [dimensions](~series.dimensions) is used to defined name for a certain dime
 
 ```ts
 series: {
-    type: 'xxx',
+    type: 'candlestick',
     dimensions: ['date', 'open', 'close', 'highest', 'lowest'],
     encode: {
         x: 'date',
-        y: ['open', 'close', 'highest', 'lowest']
+        // Candlesticks expect the low before the high, even when the source columns are reversed.
+        y: ['open', 'close', 'lowest', 'highest']
     }
 }
 ```

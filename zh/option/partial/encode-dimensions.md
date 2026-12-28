@@ -31,11 +31,12 @@ option = {
 
 ```ts
 series: {
-    type: 'xxx',
+    type: 'candlestick',
     dimensions: ['date', 'open', 'close', 'highest', 'lowest'],
     encode: {
         x: 'date',
-        y: ['open', 'close', 'highest', 'lowest']
+        // K 线图的最低价要排在最高价之前，即使数据源中的列顺序相反。
+        y: ['open', 'close', 'lowest', 'highest']
     }
 }
 ```
