@@ -174,7 +174,7 @@ const option = {
 };
 </ExampleBaseOption>
 
-<ExampleBaseOption name="parallel-large" title="大数据量平行坐标">
+<ExampleBaseOption name="parallel-large" title="大数据量平行坐标" title-en="Expandable axes">
 
 var geoCoordMap = {
     "Amsterdam": [4.895168,52.370216],
