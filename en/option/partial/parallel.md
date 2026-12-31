@@ -139,9 +139,7 @@ When configuring multiple [parallelAxis](~parallelAxis), there might be some com
 
 {{ target: partial-parallel-high-dim }}
 
-When dimension number is extremely large, say, more than 50 dimensions, there will be more than 50 axes, which may hardly display in a page.
+When many axes are packed together, you can spread out a group of axes while keeping the others in view.
 
-In this case, you may use [parallel.axisExpandable](~parallel.axisExpandable) to improve the display. See this example:
-
-~[600x460](${galleryViewPath}map-parallel-prices&edit=1&reset=1)
+On desktop, click **Try It** next to [parallel.axisExpandable](~parallel.axisExpandable) and choose **Expandable axes** in the preview. Click a compressed area of the chart to expand it.
 
