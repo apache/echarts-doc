@@ -61,6 +61,13 @@ The end angle of gauge chart.
 
 Whether the scale in gauge chart increases clockwise.
 
+{{ use: partial-cursor(
+    targetDesc = "when hovering over a gauge pointer or progress arc",
+    version = "6.2.0"
+) }}
+
+Set `cursor: 'default'` to show the standard arrow instead of a hand.
+
 ## data(Array)
 
 {{ use: partial-1d-data-desc() }}
@@ -78,6 +85,12 @@ Data name.
 <ExampleUIControlNumber default="0" step="1" />
 
 Data value.
+
+### cursor(string)
+
+{{ use: partial-version(version = "6.2.0") }}
+
+Overrides [series.cursor](~series-gauge.cursor) for this item's pointer and progress arc.
 
 ### itemStyle(Object)
 

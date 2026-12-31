@@ -74,6 +74,13 @@ const option = {
 
 仪表盘刻度是否是顺时针增长。
 
+{{ use: partial-cursor(
+    targetDesc = "鼠标悬停在仪表盘指针或进度条上时，",
+    version = "6.2.0"
+) }}
+
+设置 `cursor: 'default'` 可将手形光标改为默认箭头。
+
 ## data(Array)
 
 {{ use: partial-1d-data-desc() }}
@@ -91,6 +98,12 @@ const option = {
 <ExampleUIControlNumber default="0" step="1" />
 
 数据值。
+
+### cursor(string)
+
+{{ use: partial-version(version = "6.2.0") }}
+
+单独设置该数据项的指针和进度条上的鼠标样式，优先于 [series.cursor](~series-gauge.cursor)。
 
 ### itemStyle(Object)
 
