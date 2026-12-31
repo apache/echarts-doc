@@ -55,7 +55,7 @@
     "scroll-into-view": "^1.16.2",
     "string-similarity-js": "^2.1.4",
     "vanilla-lazyload": "^12.5.1",
-    "vue-i18n": "^8.18.2",
+    "vue-i18n": "^11.4.22",
     "vue-text-highlight": "^2.0.10",
     "zrender": "^5.4.0"
   }
