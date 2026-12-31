@@ -322,6 +322,15 @@
 formatter: '{b0}: {c0}<br />{b1}: {c1}'
 ```
 
+`{c0}` 中的数字是系列索引。字符串模板不支持用 `{c.count}` 这样的写法读取字段。例如，当 [dataset.source](~dataset.source) 中的每行数据都是带有 `count` 字段的对象时，可以通过回调函数读取该字段：
+
+```js
+tooltip: {
+    trigger: 'item',
+    formatter: params => echarts.format.encodeHTML(params.data.count)
+}
+```
+
 
 **2. 回调函数**
 

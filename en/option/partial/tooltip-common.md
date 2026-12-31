@@ -316,6 +316,15 @@ The template variables are `{a}`, `{b}`, `{c}`, `{d}` and `{e}`, which stands fo
 formatter: '{b0}: {c0}<br />{b1}: {c1}'
 ```
 
+The index in `{c0}` selects a series. String templates don't support named fields such as `{c.count}`. For example, if each row of [dataset.source](~dataset.source) is an object with a `count` field, use a callback to read it:
+
+```js
+tooltip: {
+    trigger: 'item',
+    formatter: params => echarts.format.encodeHTML(params.data.count)
+}
+```
+
 
 **2. Callback function**
 
